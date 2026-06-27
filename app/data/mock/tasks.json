@@ -1,0 +1,83 @@
+[
+  {
+    "id": "t-2026q2",
+    "file": "2026-Q2 季度战略复盘.mp4",
+    "sizeMB": 248,
+    "durationMin": 53,
+    "uploader": "a3f9…",
+    "uploadedAt": "2026-06-26 14:32",
+    "status": "completed",
+    "visibility": "public",
+    "estimatedMs": 570000,
+    "actualMs": 522000,
+    "hotWords": [
+      { "word": "OKR",      "hits": 12 },
+      { "word": "ICP",      "hits":  8 },
+      { "word": "PMO",      "hits":  3 },
+      { "word": "客户成功", "hits":  5 },
+      { "word": "ARR",      "hits":  2 }
+    ]
+  },
+  {
+    "id": "t-weekly-0625",
+    "file": "产品周会 0625.m4a",
+    "sizeMB": 32,
+    "durationMin": 22,
+    "uploader": "b71c…",
+    "uploadedAt": "2026-06-27 09:18",
+    "status": "processing",
+    "visibility": "public",
+    "estimatedMs": 300000,
+    "actualMs": null,
+    "currentStage": "asr",
+    "hotWords": [
+      { "word": "OKR",  "hits": 4 },
+      { "word": "SaaS", "hits": 6 }
+    ]
+  },
+  {
+    "id": "t-interview",
+    "file": "客户访谈录音.mp3",
+    "sizeMB": 18,
+    "durationMin": 15,
+    "uploader": "a3f9…",
+    "uploadedAt": "2026-06-25 16:02",
+    "status": "failed",
+    "visibility": "public",
+    "estimatedMs": 180000,
+    "actualMs": 72000,
+    "failReason": "所有 ASR 引擎返回错误",
+    "hotWords": []
+  },
+  {
+    "id": "t-sales-0612",
+    "file": "销售复盘 0612.m4a",
+    "sizeMB": 41,
+    "durationMin": 36,
+    "uploader": "7e22…",
+    "uploadedAt": "2026-06-12 11:05",
+    "status": "completed",
+    "visibility": "cleared",
+    "estimatedMs": 372000,
+    "actualMs": 358000,
+    "hotWords": [
+      { "word": "续费率", "hits": 9 },
+      { "word": "ARR",   "hits": 7 }
+    ]
+  },
+  {
+    "id": "t-trial-0605",
+    "file": "早期试用录音.mp3",
+    "sizeMB": 12,
+    "durationMin": 18,
+    "uploader": "5ab1…",
+    "uploadedAt": "2026-06-05 09:40",
+    "status": "completed",
+    "visibility": "hidden",
+    "estimatedMs": 240000,
+    "actualMs": 227000,
+    "hotWords": [
+      { "word": "DAU", "hits": 3 }
+    ]
+  }
+]
